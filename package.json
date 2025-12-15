@@ -1,10 +1,11 @@
 {
-  "name": "mcp-quickbase",
+  "name": "@iflow-mcp/mcp-quickbase",
   "version": "2.0.5",
   "description": "Work with Quickbase via Model Context Protocol",
   "main": "dist/mcp-stdio-server.js",
   "types": "dist/mcp-stdio-server.d.ts",
   "bin": {
+    "@iflow-mcp/mcp-quickbase": "dist/mcp-stdio-server.js",
     "mcp-quickbase": "dist/mcp-stdio-server.js"
   },
   "scripts": {
@@ -22,11 +23,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/danielbushman/MCP-Quickbase.git"
+    "url": "git+https://github.com/iflow-mcp/MCP-Quickbase-3.git"
   },
-  "homepage": "https://github.com/danielbushman/MCP-Quickbase#readme",
+  "homepage": "https://github.com/iflow-mcp/MCP-Quickbase-3#readme",
   "bugs": {
-    "url": "https://github.com/danielbushman/MCP-Quickbase/issues"
+    "url": "https://github.com/iflow-mcp/MCP-Quickbase-3/issues"
   },
   "keywords": [
     "mcp",

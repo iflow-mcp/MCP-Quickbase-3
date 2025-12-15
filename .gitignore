@@ -63,4 +63,24 @@ quickbase_cache/
 **/settings.local.json
 coverage/
 
-.mcp.json
+.mcp.jsonlevel.log
+serverConfig.json
+*.pyc
+*.pyo
+*.pyd
+.eslintcache
+.node_repl_history
+*.tgz
+*.tar.gz
+.cache/
+.parcel-cache/
+.next/
+out/
+.nuxt/
+.vuepress/dist
+.serverless/
+.fusebox/
+.dynamodb/
+*_request_body.json
+api_id.txt
+logo_prompt.txt
